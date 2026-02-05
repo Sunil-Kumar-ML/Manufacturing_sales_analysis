@@ -52,3 +52,4 @@ manufacturing_sales group by product order by avg_profit_margin desc;
 --best month for sales
 select month_name,sum(sales) as total_sales from manufacturing_sales
 group by month,month_name order by total_sales desc;
+
